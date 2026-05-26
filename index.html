@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEP</title>
+  <link rel="icon" type="image/png" href="images/logo SEP.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header>
+    <nav class="navbar">
+      <a href="#accueil" class="navbar-brand">
+        <img src="images/logo SEP.png" alt="Logo Simplicité École Professionnelle" class="logo-mark">
+        <span class="logo">Simplicité École Professionnelle</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#stats">Statistiques</a></li>
+        <li><a href="#formations">Formations</a></li>
+        <li><a href="#temoignages">Témoignages</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><button id="open-login-modal" class="btn-login">S'inscrire</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div id="login-modal" class="login-modal hidden" aria-hidden="true">
+    <div class="login-modal__overlay" data-close-login></div>
+    <div class="login-modal__content">
+      <button type="button" class="login-modal__close" aria-label="Fermer le formulaire" data-close-login>&times;</button>
+      <h2>S'inscrire</h2>
+      <p>Renseignez vos identifiants afin de contacter Simplicite pour votre inscription.</p>
+      <form class="login-form">
+
+      <label for="nom">Nom</label>
+      <input type="text" id="nom" name="nom" placeholder="Votre nom"  required>
+
+      <label for="prenom">Prénom</label>
+      <input type="text" id="prenom" name="prenom" placeholder="Votre Prenom" required>
+
+      <label for="adresse">Adresse</label>
+      <input type="text" id="adresse" name="adresse" placeholder="Miragoane, chalon, rte national #2" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="exemple@gmail.com">
+
+      <label for="options">Options de formation </label>
+      <select id="options" name="options" class="login-select" required>
+        <option value="">Choisir une option</option>
+        <option value="carrelage">Carrelage</option>
+        <option value="electricite">Électricité</option>
+        <option value="windows">Techniques Windows</option>
+        <option value="autoecole">Auto-école</option>
+        <option value="couture">Couture</option>
+        <option value="cosmetologie">Cosmétologie</option>
+      </select>
+
+      <label for="Message">Message</label>
+      <textarea id="Message" name="Message" rows="4" placeholder="Votre message..."></textarea>
+
+        <button type="submit" class="login-form__submit">S'inscrire</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <section id="accueil" class="hero">
+    <div class="hero-content">
+      <p class="hero-kicker">SIMPLICITE ECOLE PROFESSIONNELLE</p>
+      <h1>Votre avenir en toute clarté.</h1>
+      <p>Un établissement d'excellence dédié à la formation intégrale des jeunes, alliant rigueur académique, valeurs humaines et innovation pédagogique pour des parcours professionnels solides.</p>
+      <div class="hero-buttons">
+        <button onclick="document.getElementById('apropos').scrollIntoView({behavior:'smooth'})">Découvrir SEP</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATISTIQUES ================= -->
+<section id="stats" class="stats">
+  <h2>Nos chiffres clés</h2>
+  <div class="stats-container">
+    <div class="stat-item">
+      <h2><span class="counter" data-target="300">0</span>+</h2>
+      <p>Étudiants</p>
+    </div>
+    <div class="stat-item">
+      <h2><span class="counter" data-target="10">0</span>+</h2>
+      <p>Professeurs</p>
+    </div>
+    <div class="stat-item">
+      <h2><span class="counter" data-target="10">0</span>+</h2>
+      <p>Promotions</p>
+    </div>
+    <div class="stat-item">
+      <h2><span class="counter" data-target="98">0</span>%</h2>
+      <p>Taux de réussite</p>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- ================= FORMATIONS ================= -->
+  <section id="formations" class="content">
+    <h2>Nos Domaines de Formation</h2>
+    <div class="formations-grid">
+      <div class="card"><i class="fas fa-tools"></i><h3>Carrelage</h3><p>Apprenez les techniques modernes de carrelage.</p></div>
+      <div class="card"><i class="fas fa-bolt"></i><h3>Électricité</h3><p>Formation complète en installation électrique.</p></div>
+      <div class="card"><i class="fab fa-windows"></i><h3>Techniques Windows</h3><p>Maîtrisez l'environnement Windows.</p></div>
+      <div class="card"><i class="fas fa-car"></i><h3>Auto-école</h3><p>Formation pratique et théorique pour la conduite.</p></div>
+      <div class="card"><i class="fas fa-cut"></i><h3>Couture</h3><p>Apprenez la confection de vêtements modernes.</p></div>
+      <div class="card"><i class="fas fa-spa"></i><h3>Cosmétologie</h3><p>Formation en soins de beauté et esthétique.</p></div>
+    </div>
+  </section>
+
+  <!-- ================= TÉMOIGNAGES ================= -->
+  <section id="temoignages" class="testimonials">
+    <h2>Ce qu'ils disent de nous</h2>
+    <div class="slider">
+      <div class="slide active">
+        <img src="images/SANDRA.jpg" alt="Sandra" class="avatar">
+        <div class="stars">★★★★★</div>
+        <p>"Simplicité École Professionnelle m'a donné les bases solides pour réussir mes études en couture."</p>
+        <h4>Sandra CLERMONT</h4>
+      </div>
+      <div class="slide">
+        <img src="images/sep4.jpg" alt="Juvens" class="avatar">
+        <div class="stars">★★★★★</div>
+        <p>"Les professeurs sont dévoués et l'environnement est propice à l'apprentissage."</p>
+        <h4>Juvens MARCELA</h4>
+      </div>
+      <div class="slide">
+        <img src="images/sep6.jpg" alt="Kervens" class="avatar">
+        <div class="stars">★★★★★</div>
+        <p>"Une école qui m'a préparé au marché professionnel."</p>
+        <h4>Jemima JEUNE</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALERIE ================= -->
+  <section id="galerie" class="content">
+    <h2>Galerie</h2>
+    <div class="galerie-grid" id="galerie-grid">
+      <img src="images/first-grad.jpg" alt="Classe">
+      <img src="images/couture 1.jpg" alt="Atelier">
+      <img src="images/cosmetologie.jpg" alt="Étudiants">
+      <img src="images/cos.jpg" alt="Travaux pratiques">
+      <img src="images/sep 1.jpg" alt="Activité scolaire" class="gallery-hidden">
+      <img src="images/cou 5.jpg" alt="Projet couture" class="gallery-hidden">
+      <img src="images/cos 8.jpg" alt="Atelier cosmétologie" class="gallery-hidden">
+      <img src="images/grad 4.jpg" alt="Diplômés" class="gallery-hidden">
+      <img src="images/cos 1.jpg" alt="Atelier cosmétologie" class="gallery-hidden">
+      <img src="images/cos 3.jpg" alt="Soins et esthétique" class="gallery-hidden">
+      <img src="images/cos2.jpg" alt="Pratique cosmétologie" class="gallery-hidden">
+      <img src="images/couture 2.jpg" alt="Couture" class="gallery-hidden">
+      <img src="images/cou 3.jpg" alt="Couture" class="gallery-hidden">
+      <img src="images/cou 4.jpg" alt="Couture" class="gallery-hidden">
+      <img src="images/cou 6.jpg" alt="Couture" class="gallery-hidden">
+      <img src="images/cou 7.jpg" alt="Couture" class="gallery-hidden">
+      <img src="images/grad 1.jpg" alt="Diplômés" class="gallery-hidden">
+      <img src="images/grad 2.jpg" alt="Diplômés" class="gallery-hidden">
+      <img src="images/grad 3.jpg" alt="Diplômés" class="gallery-hidden">
+      <img src="images/grad 5.jpg" alt="Diplômés" class="gallery-hidden">
+      <img src="images/sep 2.jpg" alt="Activité scolaire" class="gallery-hidden">
+      <img src="images/sep 5.jpg" alt="Activité scolaire" class="gallery-hidden">
+      <img src="images/sep-3.jpg" alt="Activité scolaire" class="gallery-hidden">
+      <img src="images/sep4.jpg" alt="Activité scolaire" class="gallery-hidden">
+      <img src="images/sep6.jpg" alt="Activité scolaire" class="gallery-hidden">
+      <img src="images/machin.jpg" alt="Atelier" class="gallery-hidden">
+      <img src="images/IMG-20260522-WA0005.jpg" alt="Équipe pédagogique" class="gallery-hidden">
+      <img src="images/IMG-20260522-WA0010.jpg" alt="Équipe pédagogique" class="gallery-hidden">
+    </div>
+    <button id="gallery-toggle" class="gallery-toggle" type="button">Voir plus</button>
+  </section>
+
+  
+  <!-- ================= À PROPOS ================= -->
+  <section id="apropos" class="content about-section">
+    <div class="section-heading">
+      <p class="eyebrow">À propos</p>
+      <h2>Une école qui associe tradition, discipline et ambition</h2>
+      <p class="section-intro">
+        Simplicité École Professionnelle accompagne les jeunes vers une formation complète, pratique et orientée vers le monde du travail.
+      </p>
+    </div>
+
+    <div class="apropos-grid">
+      <article class="about-card about-story">
+        <p>
+          Fondée avec une vision claire, notre école met l'accent sur la qualité des enseignements, le respect des valeurs humaines et la préparation réelle aux métiers.
+          Chaque parcours est conçu pour aider les élèves à gagner en confiance, en autonomie et en performance.
+        </p>
+
+        <div class="about-highlights">
+          <div>
+            <span>Créée</span>
+            <strong>2025</strong>
+          </div>
+          <div>
+            <span>Domaine de Formation</span>
+            <strong>7+</strong>
+          </div>
+          <div>
+            <span>Encadrement</span>
+            <strong>10+ professeurs</strong>
+          </div>
+        </div>
+      </article>
+
+      <article class="about-card about-details">
+        <div class="detail-row">
+          <span class="detail-label">Adresse</span>
+          <span>Miragoâne, Chalon, Route Nationale #2</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Directeur</span>
+          <span>David JEAN-FILS</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Téléphone</span>
+          <span>+509 3117 5927</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Heures d'ouverture</span>
+          <span>Sam-Dim : 8h00 - 17h00</span>
+        </div>
+      </article>
+
+      <article class="about-card about-approach">
+        <h3>Notre approche pédagogique</h3>
+        <ul>
+          <li>Formation pratique et théorique équilibrée</li>
+          <li>Ateliers réguliers et projets concrets</li>
+          <li>Suivi personnalisé pour chaque apprenant</li>
+          <li>Préparation progressive au marché du travail</li>
+        </ul>
+      </article>
+
+      <article class="about-card about-image-card">
+        <img src="images/vie.jpg" alt="École Simplicité">
+        <div class="image-caption">
+          <strong>Un cadre propice à l'apprentissage</strong>
+          <p>Des espaces modernes, accueillants et adaptés aux besoins des apprenants.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section footer-brand">
+        <p class="footer-eyebrow">Simplicité École Professionnelle</p>
+        <h3>Votre avenir en toute clarté.</h3>
+        <p class="footer-description">Un établissement d'excellence dédié à la formation intégrale des jeunes, avec des parcours professionnels concrets, un encadrement attentif et un cadre propice à l'épanouissement.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h4>Liens rapides</h4>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#formations">Formations</a></li>
+          <li><a href="#temoignages">Témoignages</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section footer-contact-card">
+        <h4>Contact</h4>
+        <p><strong>Adresse :</strong> Miragoâne, Chalon, Route Nationale #2</p>
+        <p><strong>Téléphone :</strong> +509 3117 5927</p>
+        <p><strong>Horaires :</strong> Sam-Dim : 8h00 - 17h00</p>
+        <a href="https://wa.me/50931175927?text=Bonjour%2C%20je%20souhaiterais%20obtenir%20plus%20d'informations%20sur%20les%20formations%20de%20Simplicit%C3%A9%20%C3%A9cole%20professionnelle." class="footer-cta" target="_blank" rel="noopener noreferrer">Demander une information</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Simplicité École Professionnelle | Développé par ING Jhon-carey FLEURIMOND</p>
+    </div>
+  </footer>
+
+  <!-- ================= SCRIPT ================= -->
+  <script src="js/script.js"></script>
+</body>
+</html>
